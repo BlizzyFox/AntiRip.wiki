@@ -16,3 +16,6 @@ This system will randomize all the vertices of your avatar's mesh, then write th
     <img src="https://github-production-user-asset-6210df.s3.amazonaws.com/36628963/261571188-fb733d1f-229f-4bf5-afea-45812d030edc.jpg" alt="Tutorial By PxINKY"/>
   </a>
 </div>
+
+## Advanced Usage
+[[Extra information on testing, additional settings, and advanced usage.|Advanced Usage]]
