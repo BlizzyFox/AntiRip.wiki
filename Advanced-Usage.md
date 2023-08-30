@@ -38,7 +38,7 @@ Kanna Protecc allows for exceptions to be added for renaming. For maximum securi
 
 ## GoGoLoco
 
-*GogoLoco is a large complicated project. Installing like this is confirmed to work. If you have questions not involving Kanna Protecc contact the [GogoLoco Discord](https://discord.gg/gogo-loco-911793727633260544).*
+*GogoLoco is a large complicated project. Installing like this is confirmed to work. If you have questions about GoGoLoco ask in the [GogoLoco Discord](https://discord.gg/gogo-loco-911793727633260544).*
 
 Simply add the desired GogoLoco prefab to your avatar as normal and add it to the list 'Exclude Objects From Renaming'
 
