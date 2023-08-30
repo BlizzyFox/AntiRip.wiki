@@ -7,7 +7,7 @@ Really do it. Close Unity, and make a full clean copy of your entire Unity Proje
 #### Install Kanna Protecc and a supported shader
 
 1. Ensure you are using latest VRC SDK, using the [Creator Companion](https://vcc.docs.vrchat.com/). 
-2. Download the supported shader of your choice from [Supported Shaders](#supported-shaders), and import it into your Unity project.
+2. Download the supported shader of your choice from [[Supported Shaders|Supported Shaders]], and import it into your Unity project.
 3. Click ([Download](https://github.com/PlagueVRC/AntiRip/archive/refs/heads/main.zip)). Once downloaded, extract it. Once you have the folder, put that into your assets folder of your unity project.
 
 #### Prep Your FBX's.
