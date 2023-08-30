@@ -1,0 +1,15 @@
+This section is intended for users that have already followed the [[Quick Start Guide!|Quick Start Guide!]]. 
+
+## Testing in Unity
+
+Entering play mode will not decrypt the protected avatar on its own. There are many cases where users may want to test avatar features using the unity editor. [Gesture Manager](https://github.com/BlackStartx/VRC-Gesture-Manager) is the recommended way to do this. The package can be installed from their [github](https://github.com/BlackStartx/VRC-Gesture-Manager) or through the [Creator Companion](https://vcc.docs.vrchat.com/) if curated packages are enabled. 
+
+<b>Gesture manager needs to access stored parameters in order to show the avatar as it will appear in game.</b>
+*If you've not yet uploaded your avatar and written the keys this will not work. Upload and write keys first*
+
+1. Enable gesture manager in 'Tools -> Gesture Manager Emulator' select the game object in the Hierarchy and click the cog to edit it's settings.
+![Gesture Settings](https://github.com/BlizzyFox/AntiRip/assets/105831522/c3918b36-b51a-4848-be38-8c4a35d14d30)
+2. In 'General Settings' If you've logged into multiple accounts you may need to ensure that 'User ID' is set to the one you uploaded your protected avatar to. Under 'Simulation Settings' you need to enable 'Load stored parameters'
+![Gesturemanager2](https://github.com/BlizzyFox/AntiRip/assets/105831522/9ea380d0-6414-4b1e-ba74-cb972bfff8f4)
+
+Entering play mode through Gesture Manager will now display your avatar as it should appear in game. If the avatar does not appear normal, its possible the avatars keys were not written. Ensure VRChat is closed and write the keys.
