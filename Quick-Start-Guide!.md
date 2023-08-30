@@ -14,23 +14,23 @@ Really do it. Close Unity, and make a full clean copy of your entire Unity Proje
 
 Be sure all of this is set correctly on your FBX's. (Legacy blend shape normals and read/write on too!) 
 
-![Model](Textures/DocSteps0.png)
+![Step 0](https://github.com/BlizzyFox/AntiRip/assets/105831522/d5e13baa-8631-4f70-b0e2-89aec138408c)
 
 #### Setup VRC Components.
 
 1. Add the `KannaProteccRoot` component onto the root GameObject of your avatar, next to the `VRCAvatarDescriptor` component.
 
-![Steps 1](Textures/DocSteps1.png)
+![Step 1](https://github.com/BlizzyFox/AntiRip/assets/105831522/b3e910a3-be69-4764-82d1-ccd923d8e1e9)
 
 2. Ensure your `VRCAvatarDescriptor` has an AnimatorController specified in the 'FX Playable Layer' slot. Ensure there is also an `Animator` component on this root GameObject, and that its 'Controller' slot points to the same AnimatorController in the 'FX Playable Layer' slot on the `VRCAvatarDescriptor`. 
 
-![Steps 2](Textures/DocSteps2to3.png)
+![Step 2](https://github.com/BlizzyFox/AntiRip/assets/105831522/8c901eec-dec9-4776-8e3a-baef58b799f4)
 
 <b>The AnimatorController you specify should not be shared between multiple avatars, Kanna Protecc is going to write states into the controller which will need to be different for different avatars.</b>
 
 3. In the 'Parameters' slot of your `VRCAvatarDescriptor` ensure you have an 'Expression Parameters' object.
 
-![Step 3](Textures/DocSteps4.png)
+![DocSteps4](https://github.com/BlizzyFox/AntiRip/assets/105831522/c7c03b23-91ea-4d56-8f30-e1067bbdff2d)
 
 #### Delete your old Un-Encrypted Avatar from VRC Backend!
 
@@ -43,7 +43,7 @@ Be sure all of this is set correctly on your FBX's. (Legacy blend shape normals 
 
 1. Ensure any meshes you wish to have encrypted are using a compatible shader, such as Poiyomi.
 2. On the `KannaProteccRoot` component click the 'Protecc Avatar' button. This will produce a garbled version of your avatar with '_Encrypted_Obfuscated' appened to the name. 
-![Step 4](Textures/DocStepsG.png)
+![Scrambled avi](https://github.com/BlizzyFox/AntiRip/assets/105831522/0824ba8a-a992-444b-80b8-b2973b5e8e66)
 <b>The mesh appearing scrambled is intended behavior.</b>
 3. Go to the VRChat SDK Menu then 'Build and Publish' your avatar which has '_Encrypted_Obfuscated' appended to the name.
 
