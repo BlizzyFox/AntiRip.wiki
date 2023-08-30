@@ -1,44 +1,8 @@
-## Contents
-
-1. [Caveats of this System](#caveats-of-this-system)
-
-2. [Supported Shaders](#supported-shaders)
-
-3. [Usage Instructions](#quick-start-guide)
-
-4. [How secure is this?](#how-secure-is-this)
-
-5. [Support](#support)
-
-6. [Roadmap](#roadmap)
-
-7. [Hall Of Shame](#hall-of-shame)
-
-## Caveats of this System
-
-1. For a user to see your avatar properly in VRChat, they must have your avatar fully shown. Shaders, animations and all. You are invisible otherwise.
-
-2. This synchronizes the key with Avatar 3.0 parameters and does take up 32 bits. So this system can only work with avatars that use the VRChat Avatar 3.0 SDK.
-
-3. Only a shader from [Supported Shaders](#supported-shaders) will work with this. To request another shader to be supported, feel free to ask in the discussions tab here, or in the discord, seen in the [Support](#support) section.
-
-4. Proper integration with VRCFury is currently in development. 
-
-## Supported Shaders
-
-| Supported Shader Name  | Download |
-| ------------- | ------------- |
-| Poiyomi | https://github.com/poiyomi/PoiyomiToonShader |
-| Unity-Chan Toon Shader (UTS) | https://unity-chan.com/download/releaseNote.php?id=UTS2_0&lang=en |
-| Sunao Shader | https://booth.pm/ja/items/1723985 |
-| XSToon | https://github.com/Xiexe/Xiexes-Unity-Shaders |
-| GTAvaToon | https://github.com/rygo6/GTAvaToon |
-
 ## Quick Start Guide
 
-### Backup your project before running these operations in case it doesn't work properly and causes difficult to fix, or impossible to fix, changes in your project.
+<b>Backup your project before running these operations in case it doesn't work properly and causes difficult to fix, or impossible to fix, changes in your project.
 
-#### Really do it. Close Unity, and make a full clean copy of your entire Unity Project folder. A small percentage of avatars did have odd things in their mesh that just wouldn't work, or could cause errors, and the script could leave some assets in the project in a rather messed up state.
+Really do it. Close Unity, and make a full clean copy of your entire Unity Project folder. A small percentage of avatars did have odd things in their mesh that just wouldn't work, or could cause errors, and the script could leave some assets in the project in a rather messed up state.</b>
 
 #### Install Kanna Protecc and a supported shader
 
