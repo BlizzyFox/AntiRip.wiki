@@ -10,4 +10,4 @@
 
 ## Universal Support
 
-Universal support is currently in development. You can follow development, apply to become a tester and more in the ![Kanna Protecc Discord!](https://discord.gg/QFZAuvRSzA)
+Universal support is currently in development. You can follow development, apply to become a tester and more in the [Kanna Protecc Discord!](https://discord.gg/QFZAuvRSzA)
