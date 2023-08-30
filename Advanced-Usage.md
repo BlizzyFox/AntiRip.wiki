@@ -37,6 +37,8 @@ Kanna Protecc allows for exceptions to be added for renaming. For maximum securi
 
 ## GoGoLoco
 
+*GogoLoco is a large complicated project. Installing like this is confirmed to work. If you have other issues seek help in the [GogoLoco Discord](https://discord.gg/gogo-loco-911793727633260544).*
+
 Simply add the desired GogoLoco prefab to your avatar as normal and add it to the list 'Exclude Objects From Renaming'
 
 ![GoGoLoco](https://github.com/BlizzyFox/AntiRip/assets/105831522/dab03184-9473-48ee-81f8-51edbc82b328)
@@ -44,3 +46,15 @@ Simply add the desired GogoLoco prefab to your avatar as normal and add it to th
 Encrypt, upload and write keys as normal. The GogoLoco prefab will be ignored during encryption and VRCFury will add it to your avatar on upload. 
 
 *Note, GoGoLoco uses VRCFury to edit your avatars animators and parameters. In order to test Gogo in unity you must use VRCFury to build an editor test copy.* 
+
+## Face Tracking
+
+*Please note VRCFaceTracking is a large complicated project. Installing like this is confirmed to work. If you have issues with face tracking contact the [VRCFaceTracking Discord](https://discord.gg/Fh4FNehzKn) This is not intended to be a guide on adding face tracking to an avatar. Just an example of one way to get it working with Kanna Protecc.*
+
+[Jerry's Face tracking templates](https://github.com/Adjerry91/VRCFaceTracking-Templates) provides a VRCFury Prefab. Which template to use depends on your VRCFaceTracking setup. A detailed guide is included. Direct questions to [Jerry's Face tracking discord](https://discord.gg/yQtTsVSqx8). 
+
+Drag the prefab onto your avatar and add it to the objects to be excluded in Kanna Protecc.
+
+![VRCFace](https://github.com/BlizzyFox/AntiRip/assets/105831522/875e9542-8886-4277-8015-27e5e8211247)
+
+Encrypt, upload and write keys as normal. The Face tracking prefab will be ignored during encryption and VRCFury will add it to your avatar on upload preserving necessary parameters for OSC work. 
