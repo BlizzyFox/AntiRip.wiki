@@ -17,7 +17,9 @@ Entering play mode through Gesture Manager will now display your avatar as it sh
 ## Materials Settings
 ![Materials](https://github.com/BlizzyFox/AntiRip/assets/105831522/1d5dd771-75e4-47c5-bb17-eed3c87dbafc)
 Any additional materials that are used in animations etc that will be applied to an encrypted mesh should be added to 'Additional Materials'. Otherwise they will not be able to display the decoded mesh. 
+
 Ignored Materials allows you to use a material with a supported shader on a part of your avatar you don't want encrypted. <b> Materials in this list will not be encrypted. Do not add materials to this list that are on parts of your avatar you want to protect. </b>
 
 ## Custom Bit Key Length.
+
 You can change the 'BitKeys Length' under 'Debug' settings. This allows users with fewer parameters to spare to still use Kanna Protecc. However know that using a shorter bit key reduces the security of the encryption. Its recommended that you use as large of a 'BitKeys Length' as possible.
