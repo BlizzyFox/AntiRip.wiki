@@ -1,4 +1,4 @@
-Welcome to the AntiRip wiki!
+Welcome to the Kanna Protecc wiki!
 
 This is intended to offer more detailed information for advanced users and extra clarity.
 
