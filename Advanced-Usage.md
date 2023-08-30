@@ -46,7 +46,7 @@ Simply add the desired GogoLoco prefab to your avatar as normal and add it to th
 
 Encrypt, upload and write keys as normal. The GogoLoco prefab will be ignored during encryption and VRCFury will add it to your avatar on upload. 
 
-*Note, GoGoLoco uses VRCFury to edit your avatars animators and parameters. In order to test Gogo in unity you must use VRCFury to build an editor test copy.* 
+*Note, GoGoLoco uses VRCFury to edit your avatars animators and parameters. In order to test Gogo in unity you must use VRCFury to build an editor test copy or enter play mode before selecting the GestureManager gameobject.* 
 
 ## Face Tracking
 
