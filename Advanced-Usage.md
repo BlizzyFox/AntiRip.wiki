@@ -35,4 +35,12 @@ Kanna Protecc allows for exceptions to be added for renaming. For maximum securi
 
 ![Screenshot 2023-08-30 161535](https://github.com/BlizzyFox/AntiRip/assets/105831522/de527606-253d-4a28-aa9d-40865bdf37f0)
 
+## GoGoLoco
 
+Simply add the desired GogoLoco prefab to your avatar as normal and add it to the list 'Exclude Objects From Renaming'
+
+![GoGoLoco](https://github.com/BlizzyFox/AntiRip/assets/105831522/dab03184-9473-48ee-81f8-51edbc82b328)
+
+Encrypt, upload and write keys as normal. The GogoLoco prefab will be ignored during encryption and VRCFury will add it to your avatar on upload. 
+
+*Note, GoGoLoco uses VRCFury to edit your avatars animators and parameters. In order to test Gogo in unity you must use VRCFury to build an editor test copy.* 
